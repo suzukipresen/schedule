@@ -1,0 +1,30 @@
+<div class="plan-header">
+  <%= link_to "← 一覧に戻る", plans_path %>
+  <h3><%= @plan.title %></h3>
+  <div class="edit-link">
+    <%= link_to "編集", edit_plan_path(@plan) %>
+  </div>
+</div>
+
+<table>
+  <tr>
+    <th>開始日</th>
+    <td><%= @plan.start_date.to_fs(:date_jp)%></td>
+  </tr>
+
+  <tr>
+    <th>終了日</th>
+    <td><%= @plan.end_date.to_fs(:date_jp) %></td>
+  </tr>
+
+  <tr>
+    <th>終日</th>
+    <td><%= @plan.all_day ? "○" : "" %></td>
+  </tr>
+
+  <tr>
+    <th>スケジュールメモ</th>
+    <td><%= @plan.plan_memo %></td>
+  </tr>
+</table>
+  
