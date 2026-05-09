@@ -1,0 +1,5 @@
+ja:
+  activerecord:
+    attributes:
+      plan:
+        end_date: 終了日

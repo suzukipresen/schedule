@@ -18,6 +18,15 @@
   </head>
 
   <body>
-    <%= yield %>
+    <header>
+      <h4>スケジュール管理アプリ</h4>
+    </header>
+  <main class="container">
+    <% flash.each do |message_type, message| %>
+      <div class="flash-<%= message_type %>"><%= message %></div>
+    <% end %>
+    <div class="card">
+      <%= yield %>
+    </div>
   </body>
 </html>
